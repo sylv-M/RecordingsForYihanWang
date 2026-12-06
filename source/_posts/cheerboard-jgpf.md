@@ -265,22 +265,22 @@ top_img: false
 
 <script data-pjax>
 (function() {
-  const ASSETS = {
+const ASSETS = {
     shortProgramPhotos: [
-      '/img/gettyimages-2296267662-594x594.jpg',
-      '/img/gettyimages-2296267728-594x594.jpg',
-      '/img/gettyimages-2296267736-594x594.jpg',
-      '/img/gettyimages-2291695705-594x594.jpg'
+      '/RecordingsForYihanWang/img/gettyimages-2296267662-594x594.jpg',
+      '/RecordingsForYihanWang/img/gettyimages-2296267728-594x594.jpg',
+      '/RecordingsForYihanWang/img/gettyimages-2296267736-594x594.jpg',
+      '/RecordingsForYihanWang/img/gettyimages-2291695705-594x594.jpg'
     ],
     freeSkatePhotos: [
-      '/img/gettyimages-2296703731-594x594.jpg',
-      '/img/gettyimages-2296699888-594x594.jpg',
-      '/img/gettyimages-2291899300-594x594.jpg',
-      '/img/gettyimages-2296703656-594x594.jpg'
+      '/RecordingsForYihanWang/img/gettyimages-2296703731-594x594.jpg',
+      '/RecordingsForYihanWang/img/gettyimages-2296699888-594x594.jpg',
+      '/RecordingsForYihanWang/img/gettyimages-2291899300-594x594.jpg',
+      '/RecordingsForYihanWang/img/gettyimages-2296703656-594x594.jpg'
     ],
-    kuromiMain: '/img/kuromi5.png',
-    kuromiKissLeft: '/img/kuromi6.png',
-    kuromiKissRight: '/img/kuromi7.png'
+    kuromiMain: '/RecordingsForYihanWang/img/kuromi5.png',
+    kuromiKissLeft: '/RecordingsForYihanWang/img/kuromi6.png',
+    kuromiKissRight: '/RecordingsForYihanWang/img/kuromi7.png'
   };
 
   const COUNT_GET_URL = 'https://api.counterapi.dev/v1/yihan-jgpf-2026/cheer-users/';
