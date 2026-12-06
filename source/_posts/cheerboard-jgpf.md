@@ -1,5 +1,5 @@
 ---
-title: JGPF 冰场应援站 · 点击为王一涵加油
+title: JGPF加油站
 date: 2026-12-07 12:00:00
 top_img: false
 ---
