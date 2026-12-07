@@ -188,7 +188,7 @@ top_img: false
     background-size: contain;
     background-position: center;
     background-repeat: no-repeat;
-    transform: translateX(-26px);
+    transform: translateX(-10px);
     pointer-events: none;
   }
 
