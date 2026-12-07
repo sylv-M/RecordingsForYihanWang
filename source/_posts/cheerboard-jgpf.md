@@ -366,8 +366,7 @@ top_img: false
     kuromiKissLeft: '/RecordingsForYihanWang/img/kuromi6.png',
     kuromiKissRight: '/RecordingsForYihanWang/img/kuromi7.png',
     kuromiBack: '/RecordingsForYihanWang/img/kuromi8.png',
-    // 【BGM 音频文件路径】将你的 mp3 放到仓库 source/music/legends-never-die.mp3 即可
-    bgmUrl: '/RecordingsForYihanWang/music/LegendsNeverNie.mp3'
+    bgmUrl: '/RecordingsForYihanWang/music/LegendsNeverDie.mp3'
   };
 
   const COUNT_NAMESPACE = 'yihan-wang-jgpf-2026';
