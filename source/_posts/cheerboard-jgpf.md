@@ -6,7 +6,6 @@ top_img: false
 
 {% raw %}
 <style>
-  /* 隐藏多余的文章元信息和底部上一篇卡片 */
   #post-info,
   #pagination,
   .post-copyright,
@@ -29,7 +28,6 @@ top_img: false
     font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
   }
 
-  /* 顶部标题区 + 右侧迷你 BGM 播放胶囊 */
   .yh-header {
     display: flex;
     justify-content: space-between;
@@ -49,7 +47,6 @@ top_img: false
     margin-top: 4px;
   }
 
-  /* 迷你 BGM 胶囊控件 */
   .yh-bgm-pill {
     display: inline-flex;
     align-items: center;
@@ -90,7 +87,6 @@ top_img: false
     to { transform: rotate(360deg); }
   }
 
-  /* 无边界感的全宽弹幕轨道 */
   .yh-danmaku-row {
     position: relative;
     width: 100%;
@@ -118,7 +114,6 @@ top_img: false
     to { left: 0%; transform: translateX(-105%); }
   }
 
-  /* 中央主视觉区：双层交叉淡入淡出背景 + 中心光环按钮 */
   .yh-hero-box {
     position: relative;
     width: 100%;
@@ -159,7 +154,6 @@ top_img: false
     opacity: 0.52;
   }
 
-  /* 中心光环 + 粉蓝渐变库洛米圆形按钮（直径 172px） */
   .yh-center-hub {
     position: relative;
     z-index: 10;
@@ -184,7 +178,6 @@ top_img: false
     transition: stroke 0.25s ease, opacity 0.15s ease;
   }
 
-  /* 左上角浅粉色 -> 右下角浅蓝色 柔和渐变实心按钮 */
   .yh-kuromi-btn {
     position: relative;
     z-index: 20;
@@ -225,7 +218,6 @@ top_img: false
     pointer-events: none;
   }
 
-  /* 初始库洛米贴纸（包含你最新的向左偏移调整） */
   .yh-kuromi-sticker {
     width: 130px;
     height: 130px;
@@ -250,7 +242,6 @@ top_img: false
     margin: 2px 0;
   }
 
-  /* 飞出的两只大号库洛米（4秒慢速放大飞出，全程不透明） */
   .yh-flying-kuromi {
     position: absolute;
     width: 96px;
@@ -301,7 +292,6 @@ top_img: false
 </style>
 
 <div class="yh-stage" id="yhCheerStage">
-  <!-- 1. 顶部标题区（已改为 JGPF加油站）+ BGM 播放胶囊 -->
   <div class="yh-header">
     <div>
       <div class="yh-main-title">JGPF加油站</div>
@@ -314,13 +304,10 @@ top_img: false
     </div>
   </div>
 
-  <!-- 隐藏的原生循环播放器 -->
   <audio id="yhBgmAudio" loop preload="auto"></audio>
 
-  <!-- 2. 无边界感的透明全宽弹幕区 -->
   <div class="yh-danmaku-row" id="yhDanmakuZone"></div>
 
-  <!-- 3. 双拼柔和交叉淡入背景 + 粉蓝渐变库洛米按钮 -->
   <div class="yh-hero-box" id="yhHeroBox">
     <div class="yh-bg-split">
       <div class="yh-bg-half left">
@@ -341,7 +328,6 @@ top_img: false
     </div>
   </div>
 
-  <!-- 4. 底部实时时间统计 -->
   <div class="yh-footer-stat">
     截至 <span class="yh-live-time" id="yhLiveTime">--</span> 共有<span class="yh-total-num" id="yhTotalNum">--</span>人为王一涵加油
   </div>
@@ -387,7 +373,6 @@ top_img: false
   const totalNumEl  = document.getElementById('yhTotalNum');
   const dmZone      = document.getElementById('yhDanmakuZone');
 
-  // ================= BGM 音乐控制逻辑 =================
   const bgmAudio = document.getElementById('yhBgmAudio');
   const bgmPill  = document.getElementById('yhBgmPill');
   const bgmIcon  = document.getElementById('yhBgmIcon');
@@ -409,7 +394,6 @@ top_img: false
     bgmAudio.play().then(syncBgmUI).catch(() => {});
   }
 
-  // 尝试直接自动播放；若被浏览器拦截，则监听用户首次触摸/点击任意区域自动触发播放
   tryAutoPlayBgm();
   const unlockEvents = ['click', 'touchstart'];
   function onFirstUserGesture(e) {
@@ -418,8 +402,7 @@ top_img: false
     unlockEvents.forEach(ev => document.removeEventListener(ev, onFirstUserGesture));
   }
   unlockEvents.forEach(ev => document.addEventListener(ev, onFirstUserGesture, { passive: true }));
-
-  // 点击右上角音乐胶囊手动切换播放/暂停
+  
   bgmPill.addEventListener('click', (e) => {
     e.stopPropagation();
     if (bgmAudio.paused) {
@@ -435,7 +418,6 @@ top_img: false
 
   mainSticker.style.backgroundImage = `url("${ASSETS.kuromiMain}")`;
 
-  // 1. 双缓冲柔和交叉淡入淡出 + 左右错峰切换
   function createCrossfadeSlider(photos, layerA, layerB) {
     if (!photos.length) return () => {};
     let idx = 0;
@@ -469,7 +451,6 @@ top_img: false
     rightTimer = setInterval(nextRight, 4600);
   }, 2300);
 
-  // 2. 绘制 12 段环形跑马灯
   const SEG_COUNT = 12;
   const segments = [];
   const cx = 107, cy = 107, r = 99;
@@ -518,7 +499,6 @@ top_img: false
   }
   startRingLoop(300);
 
-  // 3. 底部实时时间每秒更新
   function updateClock() {
     const now = new Date();
     const pad = n => String(n).padStart(2, '0');
@@ -584,7 +564,6 @@ top_img: false
       totalNumEl.textContent = currentTotal;
     });
 
-  // 4. 点击按钮：首次点亮累计人数并自动启动 BGM；已点亮后再次点击正反面翻转
   kuromiBtn.addEventListener('click', async () => {
     tryAutoPlayBgm();
 
@@ -623,7 +602,6 @@ top_img: false
     }
   });
 
-  // 5. 自动抓取下方 Twikoo 评论区真实留言作为全宽横向弹幕
   let realComments = [];
   let dmCursor = 0;
 
@@ -663,7 +641,6 @@ top_img: false
 
   const dmTimer = setInterval(shootRealDanmaku, 2600);
 
-  // 离开当前文章页面时自动暂停音乐并清理定时器
   document.addEventListener('pjax:send', () => {
     bgmAudio.pause();
     clearInterval(leftTimer);
