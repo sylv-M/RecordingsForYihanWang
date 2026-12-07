@@ -31,7 +31,7 @@ top_img: false
 
   /* 顶部标题区（独占一行） */
   .yh-header {
-    margin-bottom: 10px;
+    margin-bottom: 8px;
   }
   .yh-main-title {
     font-size: 26px;
@@ -45,15 +45,16 @@ top_img: false
     margin-top: 4px;
   }
 
-  /* 独立成行的全宽弹幕轨道 */
+  /* 1. 无背景板、无明显边界的全宽弹幕轨道（左右边缘柔化渐隐） */
   .yh-danmaku-row {
     position: relative;
     width: 100%;
     height: 76px;
-    margin-bottom: 14px;
+    margin-bottom: 12px;
     overflow: hidden;
-    background: linear-gradient(90deg, rgba(253, 242, 248, 0.4), rgba(243, 232, 255, 0.4));
-    border-radius: 12px;
+    background: transparent;
+    mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
   }
   .yh-dm-pill {
     position: absolute;
@@ -100,7 +101,6 @@ top_img: false
   .yh-bg-half.left {
     border-right: 1px dashed rgba(255, 255, 255, 0.85);
   }
-  /* 双缓冲交叉淡入淡出图层，实现极柔和切换 */
   .yh-bg-layer {
     position: absolute;
     inset: 0;
@@ -114,7 +114,7 @@ top_img: false
     opacity: 0.52;
   }
 
-  /* 中心光环 + 浅粉色库洛米圆形按钮（直径 172px） */
+  /* 中心光环 + 粉蓝渐变库洛米圆形按钮（直径 172px） */
   .yh-center-hub {
     position: relative;
     z-index: 10;
@@ -139,6 +139,7 @@ top_img: false
     transition: stroke 0.25s ease, opacity 0.15s ease;
   }
 
+  /* 2. 左上角浅粉色 -> 右下角浅蓝色 柔和渐变实心按钮 */
   .yh-kuromi-btn {
     position: relative;
     z-index: 20;
@@ -146,9 +147,8 @@ top_img: false
     height: 172px;
     border-radius: 50%;
     border: 4px solid #ffffff;
-    /* 浅粉色实心背景，彻底遮住背后分界线 */
-    background: linear-gradient(145deg, #fce7f3, #fbcfe8);
-    box-shadow: 0 12px 28px rgba(236, 72, 153, 0.28);
+    background: linear-gradient(135deg, #fce7f3 0%, #f5f3ff 50%, #e0f2fe 100%);
+    box-shadow: 0 12px 28px rgba(192, 132, 252, 0.28);
     cursor: pointer;
     display: flex;
     flex-direction: column;
@@ -156,7 +156,7 @@ top_img: false
     justify-content: center;
     padding: 10px;
     text-align: center;
-    transition: transform 0.65s cubic-bezier(0.34, 1.56, 0.64, 1), background 0.4s ease;
+    transition: transform 0.65s cubic-bezier(0.34, 1.56, 0.64, 1);
     user-select: none;
     -webkit-tap-highlight-color: transparent;
     overflow: hidden;
@@ -166,10 +166,22 @@ top_img: false
   }
   .yh-kuromi-btn.flipped {
     transform: rotateY(360deg);
-    background: linear-gradient(145deg, #fce7f3, #e0f2fe);
+  }
+  .yh-kuromi-btn.back-side {
+    transform: rotateY(540deg);
+  }
+  /* 背面展示 kuromi8 时恢复正向角度显示图片 */
+  .yh-kuromi-back-sticker {
+    width: 124px;
+    height: 124px;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    transform: rotateY(180deg);
+    pointer-events: none;
   }
 
-  /* 初始库洛米贴纸：放大至 130px，且向右移动圆圈直径(172px)的 10% (即 +17px) */
+  /* 初始库洛米贴纸：放大至 130px，且向右移动圆圈直径的 10% (+17px) */
   .yh-kuromi-sticker {
     width: 130px;
     height: 130px;
@@ -194,11 +206,11 @@ top_img: false
     margin: 2px 0;
   }
 
-  /* 飞出的两只大号库洛米：尺寸 94px，持续 2 秒，放大且全程不透明 */
+  /* 3. 飞出的两只大号库洛米：飞出时间延长至 4 秒（慢一倍），放大且全程不透明 */
   .yh-flying-kuromi {
     position: absolute;
-    width: 94px;
-    height: 94px;
+    width: 96px;
+    height: 96px;
     background-size: contain;
     background-position: center;
     background-repeat: no-repeat;
@@ -235,7 +247,7 @@ top_img: false
     }
   }
 
-  /* 底部实时时间 + 累计人数 */
+  /* 5. 底部实时时间背景改为透明，保持原文字颜色 */
   .yh-footer-stat {
     margin-top: 18px;
     text-align: center;
@@ -246,9 +258,8 @@ top_img: false
   }
   .yh-live-time {
     display: inline-block;
-    background: #fdf2f8;
-    padding: 3px 10px;
-    border-radius: 6px;
+    background: transparent;
+    padding: 0 4px;
     font-variant-numeric: tabular-nums;
     color: #831843;
     font-weight: 600;
@@ -270,10 +281,10 @@ top_img: false
     <div class="yh-sub-title">点击按钮为六六加油吧！</div>
   </div>
 
-  <!-- 2. 独立成行的全宽弹幕区 -->
+  <!-- 2. 无边界感的透明全宽弹幕区 -->
   <div class="yh-danmaku-row" id="yhDanmakuZone"></div>
 
-  <!-- 3. 双拼柔和交叉淡入背景 + 浅粉库洛米按钮 -->
+  <!-- 3. 双拼柔和交叉淡入背景 + 粉蓝渐变库洛米按钮 -->
   <div class="yh-hero-box" id="yhHeroBox">
     <div class="yh-bg-split">
       <div class="yh-bg-half left">
@@ -294,7 +305,7 @@ top_img: false
     </div>
   </div>
 
-  <!-- 4. 底部实时时间统计 -->
+  <!-- 4. 底部实时时间统计（透明时间背景） -->
   <div class="yh-footer-stat">
     截至 <span class="yh-live-time" id="yhLiveTime">--</span> 共有<span class="yh-total-num" id="yhTotalNum">--</span>人为王一涵加油
   </div>
@@ -317,10 +328,10 @@ top_img: false
     ],
     kuromiMain: '/RecordingsForYihanWang/img/kuromi5.png',
     kuromiKissLeft: '/RecordingsForYihanWang/img/kuromi6.png',
-    kuromiKissRight: '/RecordingsForYihanWang/img/kuromi7.png'
+    kuromiKissRight: '/RecordingsForYihanWang/img/kuromi7.png',
+    kuromiBack: '/RecordingsForYihanWang/img/kuromi8.png'
   };
 
-  // 使用跨设备稳定同步的 Abacus 计数服务（GET 查询当前值，HIT 原子加一）
   const COUNT_NAMESPACE = 'yihan-wang-jgpf-2026';
   const COUNT_KEY       = 'supporters-v2';
   const COUNT_GET_URL   = `https://abacus.jasoncameron.dev/get/${COUNT_NAMESPACE}/${COUNT_KEY}`;
@@ -368,7 +379,6 @@ top_img: false
   const nextLeft  = createCrossfadeSlider(ASSETS.shortProgramPhotos, leftA, leftB);
   const nextRight = createCrossfadeSlider(ASSETS.freeSkatePhotos, rightA, rightB);
 
-  // 左侧每 4.6 秒柔和切换；右侧延迟 2.3 秒后也每 4.6 秒切换，实现异步错峰
   const leftTimer = setInterval(nextLeft, 4600);
   let rightTimer = null;
   const rightDelayTimer = setTimeout(() => {
@@ -376,7 +386,7 @@ top_img: false
     rightTimer = setInterval(nextRight, 4600);
   }, 2300);
 
-  // 2. 绘制 12 段环形跑马灯（初始绿环顺时针 0.3s，点击后蓝环逆时针 0.12s）
+  // 2. 绘制 12 段环形跑马灯
   const SEG_COUNT = 12;
   const segments = [];
   const cx = 107, cy = 107, r = 99;
@@ -397,6 +407,8 @@ top_img: false
 
   let activeIndex = 0;
   let isCheered = false;
+  let myRankValue = null;
+  let isShowingBack = false; // 记录当前是否翻转到了 kuromi8 背面
   let ringInterval = null;
 
   function renderRingStep() {
@@ -432,37 +444,47 @@ top_img: false
   updateClock();
   const clockTimer = setInterval(updateClock, 1000);
 
-  // 4. 切换到已应援状态 + 错峰飞吻库洛米（左先飞、右后飞，各 2 秒且不透明）
+  // 渲染按钮正面（第 X 位排名文字）
+  function renderRankFace(rank) {
+    kuromiBtn.innerHTML = `<div class="yh-cheered-text">你是第<strong>${rank}</strong>位为王一涵加油的人</div>`;
+  }
+
+  // 渲染按钮背面（kuromi8 贴纸）
+  function renderBackFace() {
+    kuromiBtn.innerHTML = `<div class="yh-kuromi-back-sticker" style="background-image:url('${ASSETS.kuromiBack}')"></div>`;
+  }
+
+  // 切换到已应援状态 + 4 秒慢速飞吻库洛米（左先飞、右后飞）
   function applyCheeredState(rank, withAnimation) {
     isCheered = true;
+    myRankValue = rank;
+    isShowingBack = false;
     startRingLoop(120);
 
     if (withAnimation) {
       kuromiBtn.classList.add('flipped');
 
-      // 左边库洛米先飞（持续 2 秒，全程不透明）
+      // 左边库洛米先飞（持续 4 秒，慢一倍，全程不透明）
       const kiss1 = document.createElement('div');
       kiss1.style.backgroundImage = `url("${ASSETS.kuromiKissLeft}")`;
       kiss1.className = 'yh-flying-kuromi';
-      kiss1.style.animation = 'flyKissLeft 2s cubic-bezier(0.22, 1, 0.36, 1) forwards';
+      kiss1.style.animation = 'flyKissLeft 4s cubic-bezier(0.22, 1, 0.36, 1) forwards';
       centerHub.appendChild(kiss1);
-      setTimeout(() => kiss1.remove(), 2000);
+      setTimeout(() => kiss1.remove(), 4000);
 
-      // 右边库洛米延迟 0.45 秒后再飞（同样持续 2 秒，全程不透明）
+      // 右边库洛米延迟 0.8 秒后再飞（同样持续 4 秒，全程不透明）
       setTimeout(() => {
         const kiss2 = document.createElement('div');
         kiss2.style.backgroundImage = `url("${ASSETS.kuromiKissRight}")`;
         kiss2.className = 'yh-flying-kuromi';
-        kiss2.style.animation = 'flyKissRight 2s cubic-bezier(0.22, 1, 0.36, 1) forwards';
+        kiss2.style.animation = 'flyKissRight 4s cubic-bezier(0.22, 1, 0.36, 1) forwards';
         centerHub.appendChild(kiss2);
-        setTimeout(() => kiss2.remove(), 2000);
-      }, 450);
-    } else {
-      kuromiBtn.style.background = 'linear-gradient(145deg, #fce7f3, #e0f2fe)';
+        setTimeout(() => kiss2.remove(), 4000);
+      }, 800);
     }
 
     setTimeout(() => {
-      kuromiBtn.innerHTML = `<div class="yh-cheered-text">你是第<strong>${rank}</strong>位为王一涵加油的人</div>`;
+      renderRankFace(rank);
     }, withAnimation ? 260 : 0);
   }
 
@@ -471,12 +493,11 @@ top_img: false
     applyCheeredState(savedRank, false);
   }
 
-  // 从 Abacus 获取真实全网总人数
+  // 获取全网总人数
   let currentTotal = 0;
   fetch(COUNT_GET_URL, { cache: 'no-store' })
     .then(r => r.json())
     .then(d => {
-      // Abacus 返回格式为 { value: number }；若 key 尚未初始化则可能返回 404 或 value 为 null
       const remoteVal = typeof d.value === 'number' ? d.value : 0;
       currentTotal = Math.max(remoteVal, savedRank ? Number(savedRank) : 0);
       totalNumEl.textContent = currentTotal;
@@ -486,11 +507,23 @@ top_img: false
       totalNumEl.textContent = currentTotal;
     });
 
-  // 点击按钮触发全网原子计数 +1
+  // 4. 点击按钮：首次点亮累计人数；已点亮后再次点击在“排名文字”和“kuromi8 背面”之间反复翻转，不增加人数
   kuromiBtn.addEventListener('click', async () => {
-    if (isCheered) return;
-    isCheered = true;
+    if (isCheered) {
+      isShowingBack = !isShowingBack;
+      if (isShowingBack) {
+        kuromiBtn.classList.remove('flipped');
+        kuromiBtn.classList.add('back-side');
+        setTimeout(() => renderBackFace(), 220);
+      } else {
+        kuromiBtn.classList.remove('back-side');
+        kuromiBtn.classList.add('flipped');
+        setTimeout(() => renderRankFace(myRankValue), 220);
+      }
+      return;
+    }
 
+    isCheered = true;
     const optimisticRank = currentTotal + 1;
     totalNumEl.textContent = optimisticRank;
     applyCheeredState(optimisticRank, true);
@@ -500,15 +533,18 @@ top_img: false
       const data = await res.json();
       const realRank = typeof data.value === 'number' ? data.value : optimisticRank;
       currentTotal = realRank;
+      myRankValue = realRank;
       totalNumEl.textContent = realRank;
       localStorage.setItem(STORAGE_KEY, String(realRank));
-      kuromiBtn.innerHTML = `<div class="yh-cheered-text">你是第<strong>${realRank}</strong>位为王一涵加油的人</div>`;
+      if (!isShowingBack) {
+        renderRankFace(realRank);
+      }
     } catch (e) {
       localStorage.setItem(STORAGE_KEY, String(optimisticRank));
     }
   });
 
-  // 5. 自动抓取下方 Twikoo 评论区真实留言作为全宽横向弹幕
+  // 自动抓取下方 Twikoo 评论区真实留言作为全宽横向弹幕
   let realComments = [];
   let dmCursor = 0;
 
