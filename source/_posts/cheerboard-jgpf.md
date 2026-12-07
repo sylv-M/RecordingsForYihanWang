@@ -29,8 +29,12 @@ top_img: false
     font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
   }
 
-  /* 顶部标题区（独占一行） */
+  /* 顶部标题区 + 右侧迷你 BGM 播放胶囊 */
   .yh-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
     margin-bottom: 8px;
   }
   .yh-main-title {
@@ -45,7 +49,48 @@ top_img: false
     margin-top: 4px;
   }
 
-  /* 1. 无背景板、无明显边界的全宽弹幕轨道（左右边缘柔化渐隐） */
+  /* 迷你 BGM 胶囊控件 */
+  .yh-bgm-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #fdf2f8, #eff6ff);
+    border: 1px solid #fbcfe8;
+    color: #831843;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+    user-select: none;
+    flex-shrink: 0;
+    box-shadow: 0 2px 8px rgba(236, 72, 153, 0.12);
+    transition: transform 0.15s ease, box-shadow 0.2s ease;
+  }
+  .yh-bgm-pill:active {
+    transform: scale(0.95);
+  }
+  .yh-bgm-disc {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ec4899, #3b82f6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 10px;
+    flex-shrink: 0;
+  }
+  .yh-bgm-pill.playing .yh-bgm-disc {
+    animation: yhSpinDisc 3.5s linear infinite;
+  }
+  @keyframes yhSpinDisc {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  /* 无边界感的全宽弹幕轨道 */
   .yh-danmaku-row {
     position: relative;
     width: 100%;
@@ -139,7 +184,7 @@ top_img: false
     transition: stroke 0.25s ease, opacity 0.15s ease;
   }
 
-  /* 2. 左上角浅粉色 -> 右下角浅蓝色 柔和渐变实心按钮 */
+  /* 左上角浅粉色 -> 右下角浅蓝色 柔和渐变实心按钮 */
   .yh-kuromi-btn {
     position: relative;
     z-index: 20;
@@ -170,7 +215,6 @@ top_img: false
   .yh-kuromi-btn.back-side {
     transform: rotateY(540deg);
   }
-  /* 背面展示 kuromi8 时恢复正向角度显示图片 */
   .yh-kuromi-back-sticker {
     width: 124px;
     height: 124px;
@@ -181,14 +225,14 @@ top_img: false
     pointer-events: none;
   }
 
-  /* 初始库洛米贴纸：放大至 130px，且向右移动圆圈直径的 10% (+17px) */
+  /* 初始库洛米贴纸（包含你最新的向左偏移调整） */
   .yh-kuromi-sticker {
     width: 130px;
     height: 130px;
     background-size: contain;
     background-position: center;
     background-repeat: no-repeat;
-    transform: translateX(-10px);
+    transform: translateX(-26px);
     pointer-events: none;
   }
 
@@ -206,7 +250,7 @@ top_img: false
     margin: 2px 0;
   }
 
-  /* 3. 飞出的两只大号库洛米：飞出时间延长至 4 秒（慢一倍），放大且全程不透明 */
+  /* 飞出的两只大号库洛米（4秒慢速放大飞出，全程不透明） */
   .yh-flying-kuromi {
     position: absolute;
     width: 96px;
@@ -219,35 +263,17 @@ top_img: false
     opacity: 1;
   }
   @keyframes flyKissLeft {
-    0% {
-      opacity: 1;
-      transform: translate(0, 0) scale(0.85) rotate(0deg);
-    }
-    85% {
-      opacity: 1;
-      transform: translate(-145px, -110px) scale(1.45) rotate(-18deg);
-    }
-    100% {
-      opacity: 1;
-      transform: translate(-155px, -118px) scale(1.48) rotate(-20deg);
-    }
+    0% { opacity: 1; transform: translate(0, 0) scale(0.85) rotate(0deg); }
+    85% { opacity: 1; transform: translate(-145px, -110px) scale(1.45) rotate(-18deg); }
+    100% { opacity: 1; transform: translate(-155px, -118px) scale(1.48) rotate(-20deg); }
   }
   @keyframes flyKissRight {
-    0% {
-      opacity: 1;
-      transform: translate(0, 0) scale(0.85) rotate(0deg);
-    }
-    85% {
-      opacity: 1;
-      transform: translate(145px, -110px) scale(1.45) rotate(18deg);
-    }
-    100% {
-      opacity: 1;
-      transform: translate(155px, -118px) scale(1.48) rotate(20deg);
-    }
+    0% { opacity: 1; transform: translate(0, 0) scale(0.85) rotate(0deg); }
+    85% { opacity: 1; transform: translate(145px, -110px) scale(1.45) rotate(18deg); }
+    100% { opacity: 1; transform: translate(155px, -118px) scale(1.48) rotate(20deg); }
   }
 
-  /* 5. 底部实时时间背景改为透明，保持原文字颜色 */
+  /* 底部实时时间统计（透明时间背景） */
   .yh-footer-stat {
     margin-top: 18px;
     text-align: center;
@@ -275,11 +301,21 @@ top_img: false
 </style>
 
 <div class="yh-stage" id="yhCheerStage">
-  <!-- 1. 顶部标题区 -->
+  <!-- 1. 顶部标题区（已改为 JGPF加油站）+ BGM 播放胶囊 -->
   <div class="yh-header">
-    <div class="yh-main-title">JGPF应援站</div>
-    <div class="yh-sub-title">点击按钮为六六加油吧！</div>
+    <div>
+      <div class="yh-main-title">JGPF加油站</div>
+      <div class="yh-sub-title">点击按钮为六六加油吧！</div>
+    </div>
+
+    <div class="yh-bgm-pill" id="yhBgmPill" title="点击播放/暂停背景音乐">
+      <span class="yh-bgm-disc" id="yhBgmIcon">♪</span>
+      <span id="yhBgmLabel">Legends Never Die</span>
+    </div>
   </div>
+
+  <!-- 隐藏的原生循环播放器 -->
+  <audio id="yhBgmAudio" loop preload="auto"></audio>
 
   <!-- 2. 无边界感的透明全宽弹幕区 -->
   <div class="yh-danmaku-row" id="yhDanmakuZone"></div>
@@ -305,7 +341,7 @@ top_img: false
     </div>
   </div>
 
-  <!-- 4. 底部实时时间统计（透明时间背景） -->
+  <!-- 4. 底部实时时间统计 -->
   <div class="yh-footer-stat">
     截至 <span class="yh-live-time" id="yhLiveTime">--</span> 共有<span class="yh-total-num" id="yhTotalNum">--</span>人为王一涵加油
   </div>
@@ -329,7 +365,9 @@ top_img: false
     kuromiMain: '/RecordingsForYihanWang/img/kuromi5.png',
     kuromiKissLeft: '/RecordingsForYihanWang/img/kuromi6.png',
     kuromiKissRight: '/RecordingsForYihanWang/img/kuromi7.png',
-    kuromiBack: '/RecordingsForYihanWang/img/kuromi8.png'
+    kuromiBack: '/RecordingsForYihanWang/img/kuromi8.png',
+    // 【BGM 音频文件路径】将你的 mp3 放到仓库 source/music/legends-never-die.mp3 即可
+    bgmUrl: '/RecordingsForYihanWang/music/LegendsNeverNie.mp3'
   };
 
   const COUNT_NAMESPACE = 'yihan-wang-jgpf-2026';
@@ -349,6 +387,52 @@ top_img: false
   const liveTimeEl  = document.getElementById('yhLiveTime');
   const totalNumEl  = document.getElementById('yhTotalNum');
   const dmZone      = document.getElementById('yhDanmakuZone');
+
+  // ================= BGM 音乐控制逻辑 =================
+  const bgmAudio = document.getElementById('yhBgmAudio');
+  const bgmPill  = document.getElementById('yhBgmPill');
+  const bgmIcon  = document.getElementById('yhBgmIcon');
+  bgmAudio.src = ASSETS.bgmUrl;
+  let userPausedManually = false;
+
+  function syncBgmUI() {
+    if (!bgmAudio.paused) {
+      bgmPill.classList.add('playing');
+      bgmIcon.textContent = '❚❚';
+    } else {
+      bgmPill.classList.remove('playing');
+      bgmIcon.textContent = '♪';
+    }
+  }
+
+  function tryAutoPlayBgm() {
+    if (userPausedManually || !bgmAudio.paused) return;
+    bgmAudio.play().then(syncBgmUI).catch(() => {});
+  }
+
+  // 尝试直接自动播放；若被浏览器拦截，则监听用户首次触摸/点击任意区域自动触发播放
+  tryAutoPlayBgm();
+  const unlockEvents = ['click', 'touchstart'];
+  function onFirstUserGesture(e) {
+    if (bgmPill.contains(e.target)) return;
+    tryAutoPlayBgm();
+    unlockEvents.forEach(ev => document.removeEventListener(ev, onFirstUserGesture));
+  }
+  unlockEvents.forEach(ev => document.addEventListener(ev, onFirstUserGesture, { passive: true }));
+
+  // 点击右上角音乐胶囊手动切换播放/暂停
+  bgmPill.addEventListener('click', (e) => {
+    e.stopPropagation();
+    if (bgmAudio.paused) {
+      userPausedManually = false;
+      bgmAudio.play().then(syncBgmUI).catch(() => {});
+    } else {
+      userPausedManually = true;
+      bgmAudio.pause();
+      syncBgmUI();
+    }
+  });
+  // ====================================================
 
   mainSticker.style.backgroundImage = `url("${ASSETS.kuromiMain}")`;
 
@@ -408,7 +492,7 @@ top_img: false
   let activeIndex = 0;
   let isCheered = false;
   let myRankValue = null;
-  let isShowingBack = false; // 记录当前是否翻转到了 kuromi8 背面
+  let isShowingBack = false;
   let ringInterval = null;
 
   function renderRingStep() {
@@ -444,17 +528,14 @@ top_img: false
   updateClock();
   const clockTimer = setInterval(updateClock, 1000);
 
-  // 渲染按钮正面（第 X 位排名文字）
   function renderRankFace(rank) {
     kuromiBtn.innerHTML = `<div class="yh-cheered-text">你是第<strong>${rank}</strong>位为王一涵加油的人</div>`;
   }
 
-  // 渲染按钮背面（kuromi8 贴纸）
   function renderBackFace() {
     kuromiBtn.innerHTML = `<div class="yh-kuromi-back-sticker" style="background-image:url('${ASSETS.kuromiBack}')"></div>`;
   }
 
-  // 切换到已应援状态 + 4 秒慢速飞吻库洛米（左先飞、右后飞）
   function applyCheeredState(rank, withAnimation) {
     isCheered = true;
     myRankValue = rank;
@@ -464,7 +545,6 @@ top_img: false
     if (withAnimation) {
       kuromiBtn.classList.add('flipped');
 
-      // 左边库洛米先飞（持续 4 秒，慢一倍，全程不透明）
       const kiss1 = document.createElement('div');
       kiss1.style.backgroundImage = `url("${ASSETS.kuromiKissLeft}")`;
       kiss1.className = 'yh-flying-kuromi';
@@ -472,7 +552,6 @@ top_img: false
       centerHub.appendChild(kiss1);
       setTimeout(() => kiss1.remove(), 4000);
 
-      // 右边库洛米延迟 0.8 秒后再飞（同样持续 4 秒，全程不透明）
       setTimeout(() => {
         const kiss2 = document.createElement('div');
         kiss2.style.backgroundImage = `url("${ASSETS.kuromiKissRight}")`;
@@ -493,7 +572,6 @@ top_img: false
     applyCheeredState(savedRank, false);
   }
 
-  // 获取全网总人数
   let currentTotal = 0;
   fetch(COUNT_GET_URL, { cache: 'no-store' })
     .then(r => r.json())
@@ -507,8 +585,10 @@ top_img: false
       totalNumEl.textContent = currentTotal;
     });
 
-  // 4. 点击按钮：首次点亮累计人数；已点亮后再次点击在“排名文字”和“kuromi8 背面”之间反复翻转，不增加人数
+  // 4. 点击按钮：首次点亮累计人数并自动启动 BGM；已点亮后再次点击正反面翻转
   kuromiBtn.addEventListener('click', async () => {
+    tryAutoPlayBgm();
+
     if (isCheered) {
       isShowingBack = !isShowingBack;
       if (isShowingBack) {
@@ -544,7 +624,7 @@ top_img: false
     }
   });
 
-  // 自动抓取下方 Twikoo 评论区真实留言作为全宽横向弹幕
+  // 5. 自动抓取下方 Twikoo 评论区真实留言作为全宽横向弹幕
   let realComments = [];
   let dmCursor = 0;
 
@@ -584,7 +664,9 @@ top_img: false
 
   const dmTimer = setInterval(shootRealDanmaku, 2600);
 
+  // 离开当前文章页面时自动暂停音乐并清理定时器
   document.addEventListener('pjax:send', () => {
+    bgmAudio.pause();
     clearInterval(leftTimer);
     clearTimeout(rightDelayTimer);
     if (rightTimer) clearInterval(rightTimer);
