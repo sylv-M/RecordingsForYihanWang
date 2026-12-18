@@ -109,7 +109,7 @@ top_img: false
 
 <a class="back-btn" href="/RecordingsForYihanWang/competitions/">←返回赛季列表</a>
 
-<div class="comp-station-title">重庆JGPF <span class="comp-gallery-link" onclick="window.location.href='/RecordingsForYihanWang/gallery/26JGPF/'">查看该场比赛图片</span></div>
+<div class="comp-station-title">重庆青少年大奖赛总决赛（JGPF） <span class="comp-gallery-link" onclick="window.location.href='/RecordingsForYihanWang/gallery/26JGPF/'">查看该场比赛图片</span></div>
 <div class="program-grid">
 
   <!-- 短节目 (SP) -->
@@ -125,7 +125,7 @@ top_img: false
         style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
       </iframe>
     </div>
-    <div class="comp-title">短节目 (SP) 73.38分</div>
+    <div class="comp-title">短节目 (SP) 66.66分</div>
     <div class="comp-link-row">
       查看高清版请点击：<a href="https://www.bilibili.com/video/BV1XNywzXEJn/" target="_blank" rel="noopener noreferrer">原视频</a>
     </div>
@@ -144,7 +144,7 @@ top_img: false
         style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
       </iframe>
     </div>
-    <div class="comp-title">自由滑 (FS) 128.44分</div>
+    <div class="comp-title">自由滑 (FS) 127.61分</div>
     <div class="comp-link-row">
       查看高清版请点击：<a href="https://www.bilibili.com/video/BV1mjCtz7EcK/" target="_blank" rel="noopener noreferrer">原视频</a>
     </div>
