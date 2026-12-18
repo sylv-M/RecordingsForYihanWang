@@ -176,13 +176,14 @@ date: 2026-10-04 12:00:00
 (function() {
   // 所有比赛数据库与其对应的独立页面路径（根据您仓库中的真实文件夹路径配置）
   const compList = [
+    { title: "2026-2027赛季重庆JGPF", keywords: ["jgpf", "重庆", "总决赛", "大奖赛总决赛", "2026", "2027"], url: "/RecordingsForYihanWang/gallery/26JGPF/" },
     { title: "2026-2027赛季JGP格鲁吉亚站（巴统）", keywords: ["格鲁吉亚", "巴统", "2026", "2027", "jgp", "batumi"], url: "/RecordingsForYihanWang/gallery/26Batumi/" },
     { title: "2026-2027赛季JGP拉脱维亚站（里加）", keywords: ["拉脱维亚", "里加", "2026", "2027", "jgp", "riga"], url: "/RecordingsForYihanWang/gallery/26Riga/" },
     { title: "2025-2026赛季WJC塔林世青赛", keywords: ["塔林", "世青赛", "wjc", "2025", "2026", "tallinn"], url: "/RecordingsForYihanWang/gallery/26WJC/" },
     { title: "2025-2026赛季JGP阿塞拜疆站（巴库）", keywords: ["阿塞拜疆", "巴库", "2025", "2026", "jgp", "baku"], url: "/RecordingsForYihanWang/gallery/25Baku/" },
     { title: "2025-2026赛季JGP意大利站（瓦雷泽）", keywords: ["意大利", "瓦雷泽", "2025", "2026", "jgp", "varese"], url: "/RecordingsForYihanWang/gallery/25Varese/" },
     { title: "2024-2025赛季WJC德布勒森世青赛", keywords: ["德布勒森", "世青赛", "wjc", "2024", "2025", "debrecen"], url: "/RecordingsForYihanWang/gallery/25WJC/" },
-    { title: "2024-2025赛季JGPF", keywords: ["jgpf", "总决赛", "大奖赛总决赛", "2024", "2025"], url: "/RecordingsForYihanWang/gallery/24JGPF/" },
+    { title: "2024-2025赛季法国格勒诺布尔JGPF", keywords: ["jgpf", "法国", "格勒诺布尔", "总决赛", "大奖赛总决赛", "2024", "2025"], url: "/RecordingsForYihanWang/gallery/24JGPF/" },
     { title: "2024-2025赛季JGP中国站（无锡）", keywords: ["无锡", "中国站", "2024", "2025", "jgp", "wuxi"], url: "/RecordingsForYihanWang/gallery/24Wuxi/" },
     { title: "2024-2025赛季JGP泰国站（曼谷）", keywords: ["泰国", "曼谷", "2024", "2025", "jgp", "bangkok"], url: "/RecordingsForYihanWang/gallery/24Bangkok/" },
     { title: "2023-2024赛季JGP波兰站（格但斯克）", keywords: ["波兰", "格但斯克", "2023", "2024", "jgp", "gdansk"], url: "/RecordingsForYihanWang/gallery/23Gdansk/" },
@@ -246,6 +247,73 @@ date: 2026-10-04 12:00:00
   });
 })();
 </script>
+
+<h2 class="gallery-section-title">2025-2026赛季JGPF</h2>
+<div class="photo-grid">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2308897561-594x594.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2308897647-594x594.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2308897727-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2308897833-594x594.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2308897853-594x594.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309153172-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309153967-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309153968-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309153976-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309153989-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309154034-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309179147-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309180131-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309180139-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309180149-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309180162-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309180167-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309180169-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309180177-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309180193-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309180198-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309180204-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309180219-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309180223-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309180234-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309180242-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309180246-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309180259-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309180268-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309180274-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309180282-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309180284-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309180285-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309180295-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309180299-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309180486-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309203037-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309232568-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309232667-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309232834-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309232874-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309334424-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309334713-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309334714-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309334715-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309334716-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309334717-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309334719-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309334787-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309334884-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309354971-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309354977-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309354981-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309354982-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309354988-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309354992-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309355000-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309355001-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309355003-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309355015-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309355021-1024x1024.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2309355023-1024x1024.jpg">
+</div>
+
 
 <h2 class="gallery-section-title">2026-2027赛季JGP格鲁吉亚站（巴统）</h2>
 <div class="photo-grid">
