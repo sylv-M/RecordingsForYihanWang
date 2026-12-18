@@ -31,7 +31,6 @@ function initCustomGalleryCard() {
             <div class="gallery-mask"></div>
             <div class="gallery-info">
                 <span class="gallery-title">图集</span>
-                <span class="gallery-arrow">→</span>
             </div>
         </a>
     `;
