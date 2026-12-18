@@ -248,7 +248,7 @@ date: 2026-10-04 12:00:00
 })();
 </script>
 
-<h2 class="gallery-section-title">2025-2026赛季JGPF</h2>
+<h2 class="gallery-section-title">2026-2027赛季重庆JGPF</h2>
 <div class="photo-grid">
   <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2308897561-594x594.jpg">
   <img src="/RecordingsForYihanWang/gallery/26JGPF/gettyimages-2308897647-594x594.jpg">
@@ -422,7 +422,7 @@ date: 2026-10-04 12:00:00
   <img src="/RecordingsForYihanWang/img/gettyimages-2201614096-594x594.jpg">
 </div>
 
-<h2 class="gallery-section-title">2024-2025赛季JGPF</h2>
+<h2 class="gallery-section-title">2024-2025赛季格勒诺布尔JGPF</h2>
 <div class="photo-grid">
   <img src="/RecordingsForYihanWang/img/gettyimages-2188439659-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-2188399142-594x594.jpg">
