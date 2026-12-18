@@ -1279,19 +1279,22 @@ inject:
          cursor: default !important;
          text-decoration: none !important;
         }
-        #home_top .category-group .category-item a.blue,
-        #home_top .category-group .category-item a[href*="offstage"] {
-        background: linear-gradient(135deg, #fef9c3 0%, #fde68a 100%) !important;
-        box-shadow: 0 8px 12px -3px rgba(253, 230, 138, 0.45) !important;
+        /* 场下板块封面 */
+        .categoryGroup .categoryItem:has(a.categoryButton.blue) {
+          box-shadow: 0 8px 12px -3px rgba(253, 230, 138, 0.45) !important;
         }
-        #home_top .category-group .category-item a.blue .category-button-text::after,
-        #home_top .category-group .category-item a.blue .category-button-text::before,
-        #home_top .category-group .category-item a.blue::after,
-        #home_top .category-group .category-item a[href*="offstage"] span::after,
-        #home_top .category-group .category-item a[href*="offstage"] span::before {
+
+        a.categoryButton.blue {
+          background: linear-gradient(135deg, #fef9c3 0%, #fde68a 100%) !important;
+        }
+        a.categoryButton.blue::after,
+        .categoryButton.blue::before,
+        a.categoryButton.blue .categoryButtonText::after,
+        a.categoryButton.blue .categoryButtonText::before {
           display: none !important;
           content: none !important;
           width: 0 !important;
+          height: 0 !important;
           border: none !important;
         }
 
