@@ -150,7 +150,7 @@ top_img: false
 </div>
 
 <!-- 2. 青少年大奖赛总决赛 (JGPF) -->
-<div class="comp-station-title">青少年大奖赛总决赛 (JGPF) <span class="comp-gallery-link" onclick="window.location.href='/RecordingsForYihanWang/gallery/24JGPF/'">查看该场比赛图片</span></div>
+<div class="comp-station-title">2024法国格勒诺布尔青少年大奖赛总决赛 (JGPF) <span class="comp-gallery-link" onclick="window.location.href='/RecordingsForYihanWang/gallery/24JGPF/'">查看该场比赛图片</span></div>
 <div class="program-grid">
   <!-- 短节目 (SP) -->
   <div class="comp-card">
