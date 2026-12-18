@@ -109,7 +109,7 @@ top_img: false
 
 <a class="back-btn" href="/RecordingsForYihanWang/competitions/">←返回赛季列表</a>
 
-<div class="comp-station-title">重庆青少年大奖赛总决赛（JGPF） <span class="comp-gallery-link" onclick="window.location.href='/RecordingsForYihanWang/gallery/26JGPF/'">查看该场比赛图片</span></div>
+<div class="comp-station-title">2026重庆青少年大奖赛总决赛（JGPF） <span class="comp-gallery-link" onclick="window.location.href='/RecordingsForYihanWang/gallery/26JGPF/'">查看该场比赛图片</span></div>
 <div class="program-grid">
 
   <!-- 短节目 (SP) -->
