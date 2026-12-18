@@ -1297,7 +1297,7 @@ inject:
           height: 0 !important;
           border: none !important;
         }
-
+        a.categoryButton.blue .categoryButtonText { color: #78350f !important; }
       </style>
   bottom:
     - <script src="/RecordingsForYihanWang/js/custom_slider.js"></script>
