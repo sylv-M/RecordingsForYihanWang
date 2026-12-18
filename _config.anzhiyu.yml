@@ -1279,22 +1279,6 @@ inject:
          cursor: default !important;
          text-decoration: none !important;
         }
-        /* 隐藏“图集”卡片文字左边的小蓝条 */
-        #home_top .recent-post-top .topGroup .todayCard .todayCard-info::before,
-        #home_top .todayCard-info::before,
-        #home_top .bannerText::before,
-        #home_top .topGroup .banner-button::before,
-        #home_top .recent-post-top .topGroup .todayCard .todayCard-title::before {
-        display: none !important;
-        content: none !important;
-        }
-
-        /* 隐藏“图集”卡片文字右边的小箭头 */
-        #home_top .recent-post-top .topGroup .todayCard .anzhiyu-icon-arrow-right,
-        #home_top .topGroup .anzhiyu-icon-arrow-right,
-        #home_top .banner-button i {
-        display: none !important;
-        }
       </style>
   bottom:
     - <script src="/RecordingsForYihanWang/js/custom_slider.js"></script>
