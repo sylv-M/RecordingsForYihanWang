@@ -1280,8 +1280,9 @@ inject:
          text-decoration: none !important;
         }
         /* “场下”卡片 */
-        .categoryGroup .categoryItem:has(a.categoryButton.blue) {
-          box-shadow: 0 8px 12px -3px rgba(147, 197, 253, 0.45) !important;
+        .categoryGroup .categoryItem:has(a.categoryButton.blue),
+        .categoryGroup .categoryItem {
+          box-shadow: none !important;
         }
         a.categoryButton.blue {
           background: #93c5fd !important;
