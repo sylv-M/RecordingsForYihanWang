@@ -1279,16 +1279,19 @@ inject:
          cursor: default !important;
          text-decoration: none !important;
         }
-        /* 场下板块封面 */
+        /* “场下”卡片 */
         .categoryGroup .categoryItem:has(a.categoryButton.blue) {
-          box-shadow: 0 8px 12px -3px rgba(253, 230, 138, 0.45) !important;
+          box-shadow: 0 8px 12px -3px rgba(147, 197, 253, 0.45) !important;
+        }
+        a.categoryButton.blue {
+          background: #93c5fd !important;
         }
 
-        a.categoryButton.blue {
-          background: linear-gradient(135deg, #fef9c3 0%, #fde68a 100%) !important;
+        a.categoryButton.blue .categoryButtonText {
+          color: #ffffff !important;
         }
         a.categoryButton.blue::after,
-        .categoryButton.blue::before,
+        a.categoryButton.blue::before,
         a.categoryButton.blue .categoryButtonText::after,
         a.categoryButton.blue .categoryButtonText::before {
           display: none !important;
@@ -1297,7 +1300,6 @@ inject:
           height: 0 !important;
           border: none !important;
         }
-        a.categoryButton.blue .categoryButtonText { color: #78350f !important; }
       </style>
   bottom:
     - <script src="/RecordingsForYihanWang/js/custom_slider.js"></script>
