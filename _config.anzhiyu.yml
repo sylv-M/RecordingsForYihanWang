@@ -1300,16 +1300,6 @@ inject:
           height: 0 !important;
           border: none !important;
         }
-        @media screen and (max-width: 768px) {
-          #home_top .categoryGroup .categoryItem {
-            padding: 0 !important;
-          }
-          #home_top .categoryGroup .categoryItem a.categoryButton {
-            width: 100% !important;
-            height: 100% !important;
-            border-radius: 12px !important;
-          }
-        }
       </style>
   bottom:
     - <script src="/RecordingsForYihanWang/js/custom_slider.js"></script>
