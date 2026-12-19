@@ -10,5 +10,3 @@ comments: true
     display: none !important;
   }
 </style>
-
-<p style="font-size: 0.95rem; color: var(--anzhiyu-secondtext, #666); margin-top: 0.5rem; margin-bottom: 1.5rem;">若发现无法发图片，请刷新浏览器</p>
