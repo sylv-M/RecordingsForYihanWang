@@ -383,6 +383,7 @@ date: 2026-10-04 12:00:00
   <img src="/RecordingsForYihanWang/img/gettyimages-2236738388-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-2236738371-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-2236738368-594x594.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25Baku/Baku-1.jpg">
 </div>
 
 <h2 class="gallery-section-title">2025-2026赛季JGP意大利站（瓦雷泽）</h2>
@@ -420,6 +421,48 @@ date: 2026-10-04 12:00:00
   <img src="/RecordingsForYihanWang/img/gettyimages-2201614448-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-2201614431-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-2201614096-594x594.jpg">
+    <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-1.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-2.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-3.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-4.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-1.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-5.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-6.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-7.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-8.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-9.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-10.jpg"> 
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-11.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-12.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-13.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-14.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-15.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-16.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-17.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-18.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-19.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-20.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-21.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-22.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-23.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-24.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-25.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-26.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-27.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-28.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-29.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-30.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-31.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-32.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-33.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-34.jpg"> 
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-35.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-36.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-37.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-39.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-40.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-41.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-42.jpg">
 </div>
 
 <h2 class="gallery-section-title">2024-2025赛季格勒诺布尔JGPF</h2>
@@ -496,6 +539,8 @@ date: 2026-10-04 12:00:00
   <img src="/RecordingsForYihanWang/img/gettyimages-2176876679-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-2176876593-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-2176876301-594x594.jpg">
+  <img src="/RecordingsForYihanWang/gallery/24Wuxi/Wuxi1.jpg">
+  <img src="/RecordingsForYihanWang/gallery/24Wuxi/Wuxi2.jpg">
 </div>
 
 <h2 class="gallery-section-title">2024-2025赛季JGP泰国站（曼谷）</h2>
