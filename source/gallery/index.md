@@ -340,6 +340,15 @@ date: 2026-10-04 12:00:00
   <img src="/RecordingsForYihanWang/img/gettyimages-2296267728-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-2296267705-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-2296267662-594x594.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26Batumi/Batumi-1.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26Batumi/Batumi-2.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26Batumi/Batumi-3.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26Batumi/Batumi-4.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26Batumi/Batumi-5.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26Batumi/Batumi-6.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26Batumi/Batumi-7.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26Batumi/Batumi-8.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26Batumi/Batumi-9.jpg">
 </div>
 
 <h2 class="gallery-section-title">2026-2027赛季JGP拉脱维亚站（里加）</h2>
@@ -357,6 +366,9 @@ date: 2026-10-04 12:00:00
   <img src="/RecordingsForYihanWang/img/gettyimages-2291696017-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-2291695951-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-2291695705-594x594.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26Riga/Riga-1.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26Riga/Riga-2.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26Riga/Riga-3.jpg">
 </div>
 
 <h2 class="gallery-section-title">2025-2026赛季WJC塔林世青赛</h2>
@@ -369,6 +381,16 @@ date: 2026-10-04 12:00:00
   <img src="/RecordingsForYihanWang/img/gettyimages-2265260225-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-2264946366-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-2264946365-594x594.jpg">
+  <img src="/RecordingsForYihanWang/source/gallery/26WJC/26WJC-1.jpg">
+  <img src="/RecordingsForYihanWang/source/gallery/26WJC/26WJC-2.jpg">
+  <img src="/RecordingsForYihanWang/source/gallery/26WJC/26WJC-3.jpg">
+  <img src="/RecordingsForYihanWang/source/gallery/26WJC/26WJC-4.jpg">
+  <img src="/RecordingsForYihanWang/source/gallery/26WJC/26WJC-5.jpg">
+  <img src="/RecordingsForYihanWang/source/gallery/26WJC/26WJC-6.jpg">
+  <img src="/RecordingsForYihanWang/source/gallery/26WJC/26WJC-7.jpg">
+  <img src="/RecordingsForYihanWang/source/gallery/26WJC/26WJC-8.jpg">
+  <img src="/RecordingsForYihanWang/source/gallery/26WJC/26WJC-9.jpg">
+  <img src="/RecordingsForYihanWang/source/gallery/26WJC/26WJC-10.jpg">
 </div>
 
 <h2 class="gallery-section-title">2025-2026赛季JGP阿塞拜疆站（巴库）</h2>
@@ -421,7 +443,7 @@ date: 2026-10-04 12:00:00
   <img src="/RecordingsForYihanWang/img/gettyimages-2201614448-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-2201614431-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-2201614096-594x594.jpg">
-    <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-1.jpg">
+  <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-1.jpg">
   <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-2.jpg">
   <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-3.jpg">
   <img src="/RecordingsForYihanWang/gallery/25WJC/25WJC-4.jpg">
