@@ -6,9 +6,6 @@ comments: true
 ---
 
 <style>
-  #post-comment .comment-head .comment-headline {
-    display: none !important;
-  }
   #page .page-title,
   h1.page-title {
     font-size: 1.6rem !important;
