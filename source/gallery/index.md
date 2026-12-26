@@ -450,12 +450,19 @@ date: 2026-10-04 12:00:00
   <img src="/RecordingsForYihanWang/img/gettyimages-2187751436-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-2187751395-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-2187751360-594x594.jpg">
-  <img src="/RecordingsForYihanWang/img/gettyimages-2187751317-594x594.jpg">
-  <img src="/RecordingsForYihanWang/img/gettyimages-2187751290-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-2187751271-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-2187749520-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-2187749188-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-2187749082-594x594.jpg">
+  <img src="/RecordingsForYihanWang/gallery/24JGPF/JGPF-1.jpg">
+  <img src="/RecordingsForYihanWang/gallery/24JGPF/JGPF-2.jpg">
+  <img src="/RecordingsForYihanWang/gallery/24JGPF/JGPF-3.jpg">
+  <img src="/RecordingsForYihanWang/gallery/24JGPF/JGPF-4.jpg">
+  <img src="/RecordingsForYihanWang/gallery/24JGPF/JGPF-5.jpg">
+  <img src="/RecordingsForYihanWang/gallery/24JGPF/JGPF-6.jpg">
+  <img src="/RecordingsForYihanWang/gallery/24JGPF/JGPF-7.jpg">
+  <img src="/RecordingsForYihanWang/gallery/24JGPF/JGPF-8.jpg">
+  <img src="/RecordingsForYihanWang/gallery/24JGPF/JGPF-9.jpg">
 </div>
 
 <h2 class="gallery-section-title">2024-2025赛季JGP中国站（无锡）</h2>
@@ -519,6 +526,8 @@ date: 2026-10-04 12:00:00
   <img src="/RecordingsForYihanWang/img/gettyimages-2171500489-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-2171500466-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-2171500426-594x594.jpg">
+  <img src="/RecordingsForYihanWang/gallery/24Bangkok/Bangkok1.jpg">
+  <img src="/RecordingsForYihanWang/gallery/24Bangkok/Bangkok2.jpg">
 </div>
 
 <h2 class="gallery-section-title">2024年四大洲锦标赛表演滑</h2>
@@ -551,4 +560,9 @@ date: 2026-10-04 12:00:00
   <img src="/RecordingsForYihanWang/img/gettyimages-1680299532-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-1680298917-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-1680298879-594x594.jpg">
+  <img src="/RecordingsForYihanWang/gallery/23Budapest/Budapest1.jpg">
+  <img src="/RecordingsForYihanWang/gallery/23Budapest/Budapest2.jpg">
+  <img src="/RecordingsForYihanWang/gallery/23Budapest/Budapest3.jpg">
+  <img src="/RecordingsForYihanWang/gallery/23Budapest/Budapest4.jpg">
+  <img src="/RecordingsForYihanWang/gallery/23Budapest/Budapest5.jpg">
 </div>
