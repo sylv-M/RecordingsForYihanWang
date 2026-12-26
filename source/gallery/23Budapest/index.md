@@ -75,4 +75,9 @@ date: 2026-10-04 12:00:00
   <img src="/RecordingsForYihanWang/img/gettyimages-1680299532-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-1680298917-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-1680298879-594x594.jpg">
+  <img src="/RecordingsForYihanWang/gallery/23Budapest/Budapest1.jpg">
+  <img src="/RecordingsForYihanWang/gallery/23Budapest/Budapest2.jpg">
+  <img src="/RecordingsForYihanWang/gallery/23Budapest/Budapest3.jpg">
+  <img src="/RecordingsForYihanWang/gallery/23Budapest/Budapest4.jpg">
+  <img src="/RecordingsForYihanWang/gallery/23Budapest/Budapest5.jpg">
 </div>
