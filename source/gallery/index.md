@@ -381,16 +381,16 @@ date: 2026-10-04 12:00:00
   <img src="/RecordingsForYihanWang/img/gettyimages-2265260225-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-2264946366-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-2264946365-594x594.jpg">
-  <img src="/RecordingsForYihanWang/source/gallery/26WJC/26WJC-1.jpg">
-  <img src="/RecordingsForYihanWang/source/gallery/26WJC/26WJC-2.jpg">
-  <img src="/RecordingsForYihanWang/source/gallery/26WJC/26WJC-3.jpg">
-  <img src="/RecordingsForYihanWang/source/gallery/26WJC/26WJC-4.jpg">
-  <img src="/RecordingsForYihanWang/source/gallery/26WJC/26WJC-5.jpg">
-  <img src="/RecordingsForYihanWang/source/gallery/26WJC/26WJC-6.jpg">
-  <img src="/RecordingsForYihanWang/source/gallery/26WJC/26WJC-7.jpg">
-  <img src="/RecordingsForYihanWang/source/gallery/26WJC/26WJC-8.jpg">
-  <img src="/RecordingsForYihanWang/source/gallery/26WJC/26WJC-9.jpg">
-  <img src="/RecordingsForYihanWang/source/gallery/26WJC/26WJC-10.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26WJC/26WJC-1.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26WJC/26WJC-2.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26WJC/26WJC-3.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26WJC/26WJC-4.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26WJC/26WJC-5.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26WJC/26WJC-6.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26WJC/26WJC-7.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26WJC/26WJC-8.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26WJC/26WJC-9.jpg">
+  <img src="/RecordingsForYihanWang/gallery/26WJC/26WJC-10.jpg">
 </div>
 
 <h2 class="gallery-section-title">2025-2026赛季JGP阿塞拜疆站（巴库）</h2>
