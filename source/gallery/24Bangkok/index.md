@@ -90,6 +90,4 @@ date: 2026-10-04 12:00:00
   <img src="/RecordingsForYihanWang/img/gettyimages-2171500528-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-2171500514-594x594.jpg">
   <img src="/RecordingsForYihanWang/img/gettyimages-2171500426-594x594.jpg">
-  <img src="/RecordingsForYihanWang/gallery/24Bangkok/Bangkok1.jpg">
-  <img src="/RecordingsForYihanWang/gallery/24Bangkok/Bangkok2.jpg">
 </div>
