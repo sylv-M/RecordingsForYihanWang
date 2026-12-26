@@ -1,7 +1,7 @@
 ---
 title: 2026-2027赛季JGP拉脱维亚站（里加）图集
 date: 2026-10-04 12:00:00
-comments: false
+comments: true
 ---
 
 <style>
